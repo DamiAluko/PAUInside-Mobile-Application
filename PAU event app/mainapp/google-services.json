@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1011424890797",
+    "project_id": "auth-app-59689",
+    "storage_bucket": "auth-app-59689.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1011424890797:android:a39ed53691c194934fdb24",
+        "android_client_info": {
+          "package_name": "com.dami852.pauinside"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpDFqU4qc3gvp8GBMhTVyqS8ZFF6mcA0A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
